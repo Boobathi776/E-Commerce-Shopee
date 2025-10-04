@@ -1,0 +1,1304 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "title": "Product 1 - Automotive",
+      "price": 23165.09,
+      "currency": "INR",
+      "description": "High-quality Automotive item - product 1.",
+      "categoryId": 10,
+      "image": "https://picsum.photos/seed/prod1/300/300",
+      "rating": {
+        "rate": 4.4,
+        "count": 223
+      }
+    },
+    {
+      "id": 2,
+      "title": "Product 2 - Men's Clothing",
+      "price": 1580.28,
+      "currency": "INR",
+      "description": "High-quality Men's Clothing item - product 2.",
+      "categoryId": 1,
+      "image": "https://picsum.photos/seed/prod2/300/300",
+      "rating": {
+        "rate": 4.6,
+        "count": 289
+      }
+    },
+    {
+      "id": 3,
+      "title": "Product 3 - Home & Kitchen",
+      "price": 7885.53,
+      "currency": "INR",
+      "description": "High-quality Home & Kitchen item - product 3.",
+      "categoryId": 5,
+      "image": "https://picsum.photos/seed/prod3/300/300",
+      "rating": {
+        "rate": 2.9,
+        "count": 331
+      }
+    },
+    {
+      "id": 4,
+      "title": "Product 4 - Jewelry",
+      "price": 2768.4,
+      "currency": "INR",
+      "description": "High-quality Jewelry item - product 4.",
+      "categoryId": 9,
+      "image": "https://picsum.photos/seed/prod4/300/300",
+      "rating": {
+        "rate": 2.7,
+        "count": 139
+      }
+    },
+    {
+      "id": 5,
+      "title": "Product 5 - Toys & Games",
+      "price": 2402.77,
+      "currency": "INR",
+      "description": "High-quality Toys & Games item - product 5.",
+      "categoryId": 6,
+      "image": "https://picsum.photos/seed/prod5/300/300",
+      "rating": {
+        "rate": 1.1,
+        "count": 61
+      }
+    },
+    {
+      "id": 6,
+      "title": "Product 6 - Home & Kitchen",
+      "price": 1604.49,
+      "currency": "INR",
+      "description": "High-quality Home & Kitchen item - product 6.",
+      "categoryId": 5,
+      "image": "https://picsum.photos/seed/prod6/300/300",
+      "rating": {
+        "rate": 3.3,
+        "count": 403
+      }
+    },
+    {
+      "id": 7,
+      "title": "Product 7 - Women's Clothing",
+      "price": 2625.33,
+      "currency": "INR",
+      "description": "High-quality Women's Clothing item - product 7.",
+      "categoryId": 2,
+      "image": "https://picsum.photos/seed/prod7/300/300",
+      "rating": {
+        "rate": 4.5,
+        "count": 73
+      }
+    },
+    {
+      "id": 8,
+      "title": "Product 8 - Women's Clothing",
+      "price": 3049.39,
+      "currency": "INR",
+      "description": "High-quality Women's Clothing item - product 8.",
+      "categoryId": 2,
+      "image": "https://picsum.photos/seed/prod8/300/300",
+      "rating": {
+        "rate": 2.9,
+        "count": 373
+      }
+    },
+    {
+      "id": 9,
+      "title": "Product 9 - Sports & Outdoors",
+      "price": 1153.07,
+      "currency": "INR",
+      "description": "High-quality Sports & Outdoors item - product 9.",
+      "categoryId": 7,
+      "image": "https://picsum.photos/seed/prod9/300/300",
+      "rating": {
+        "rate": 1.9,
+        "count": 320
+      }
+    },
+    {
+      "id": 10,
+      "title": "Product 10 - Women's Clothing",
+      "price": 2503.84,
+      "currency": "INR",
+      "description": "High-quality Women's Clothing item - product 10.",
+      "categoryId": 2,
+      "image": "https://picsum.photos/seed/prod10/300/300",
+      "rating": {
+        "rate": 3.6,
+        "count": 41
+      }
+    },
+    {
+      "id": 11,
+      "title": "Product 11 - Books",
+      "price": 944.81,
+      "currency": "INR",
+      "description": "High-quality Books item - product 11.",
+      "categoryId": 4,
+      "image": "https://picsum.photos/seed/prod11/300/300",
+      "rating": {
+        "rate": 3.8,
+        "count": 146
+      }
+    },
+    {
+      "id": 12,
+      "title": "Product 12 - Men's Clothing",
+      "price": 1892.03,
+      "currency": "INR",
+      "description": "High-quality Men's Clothing item - product 12.",
+      "categoryId": 1,
+      "image": "https://picsum.photos/seed/prod12/300/300",
+      "rating": {
+        "rate": 4.2,
+        "count": 164
+      }
+    },
+    {
+      "id": 13,
+      "title": "Product 13 - Beauty",
+      "price": 3460.83,
+      "currency": "INR",
+      "description": "High-quality Beauty item - product 13.",
+      "categoryId": 8,
+      "image": "https://picsum.photos/seed/prod13/300/300",
+      "rating": {
+        "rate": 2.9,
+        "count": 408
+      }
+    },
+    {
+      "id": 14,
+      "title": "Product 14 - Toys & Games",
+      "price": 599.58,
+      "currency": "INR",
+      "description": "High-quality Toys & Games item - product 14.",
+      "categoryId": 6,
+      "image": "https://picsum.photos/seed/prod14/300/300",
+      "rating": {
+        "rate": 3.2,
+        "count": 128
+      }
+    },
+    {
+      "id": 15,
+      "title": "Product 15 - Jewelry",
+      "price": 64260.14,
+      "currency": "INR",
+      "description": "High-quality Jewelry item - product 15.",
+      "categoryId": 9,
+      "image": "https://picsum.photos/seed/prod15/300/300",
+      "rating": {
+        "rate": 4.9,
+        "count": 180
+      }
+    },
+    {
+      "id": 16,
+      "title": "Product 16 - Sports & Outdoors",
+      "price": 9012.79,
+      "currency": "INR",
+      "description": "High-quality Sports & Outdoors item - product 16.",
+      "categoryId": 7,
+      "image": "https://picsum.photos/seed/prod16/300/300",
+      "rating": {
+        "rate": 3.0,
+        "count": 383
+      }
+    },
+    {
+      "id": 17,
+      "title": "Product 17 - Beauty",
+      "price": 3876.38,
+      "currency": "INR",
+      "description": "High-quality Beauty item - product 17.",
+      "categoryId": 8,
+      "image": "https://picsum.photos/seed/prod17/300/300",
+      "rating": {
+        "rate": 1.8,
+        "count": 58
+      }
+    },
+    {
+      "id": 18,
+      "title": "Product 18 - Electronics",
+      "price": 11785.36,
+      "currency": "INR",
+      "description": "High-quality Electronics item - product 18.",
+      "categoryId": 3,
+      "image": "https://picsum.photos/seed/prod18/300/300",
+      "rating": {
+        "rate": 4.9,
+        "count": 355
+      }
+    },
+    {
+      "id": 19,
+      "title": "Product 19 - Sports & Outdoors",
+      "price": 3871.35,
+      "currency": "INR",
+      "description": "High-quality Sports & Outdoors item - product 19.",
+      "categoryId": 7,
+      "image": "https://picsum.photos/seed/prod19/300/300",
+      "rating": {
+        "rate": 2.5,
+        "count": 117
+      }
+    },
+    {
+      "id": 20,
+      "title": "Product 20 - Home & Kitchen",
+      "price": 7018.2,
+      "currency": "INR",
+      "description": "High-quality Home & Kitchen item - product 20.",
+      "categoryId": 5,
+      "image": "https://picsum.photos/seed/prod20/300/300",
+      "rating": {
+        "rate": 1.6,
+        "count": 428
+      }
+    },
+    {
+      "id": 21,
+      "title": "Product 21 - Electronics",
+      "price": 40980.18,
+      "currency": "INR",
+      "description": "High-quality Electronics item - product 21.",
+      "categoryId": 3,
+      "image": "https://picsum.photos/seed/prod21/300/300",
+      "rating": {
+        "rate": 4.2,
+        "count": 46
+      }
+    },
+    {
+      "id": 22,
+      "title": "Product 22 - Books",
+      "price": 476.97,
+      "currency": "INR",
+      "description": "High-quality Books item - product 22.",
+      "categoryId": 4,
+      "image": "https://picsum.photos/seed/prod22/300/300",
+      "rating": {
+        "rate": 4.6,
+        "count": 403
+      }
+    },
+    {
+      "id": 23,
+      "title": "Product 23 - Toys & Games",
+      "price": 616.48,
+      "currency": "INR",
+      "description": "High-quality Toys & Games item - product 23.",
+      "categoryId": 6,
+      "image": "https://picsum.photos/seed/prod23/300/300",
+      "rating": {
+        "rate": 4.2,
+        "count": 206
+      }
+    },
+    {
+      "id": 24,
+      "title": "Product 24 - Home & Kitchen",
+      "price": 5430.08,
+      "currency": "INR",
+      "description": "High-quality Home & Kitchen item - product 24.",
+      "categoryId": 5,
+      "image": "https://picsum.photos/seed/prod24/300/300",
+      "rating": {
+        "rate": 4.6,
+        "count": 451
+      }
+    },
+    {
+      "id": 25,
+      "title": "Product 25 - Sports & Outdoors",
+      "price": 7184.02,
+      "currency": "INR",
+      "description": "High-quality Sports & Outdoors item - product 25.",
+      "categoryId": 7,
+      "image": "https://picsum.photos/seed/prod25/300/300",
+      "rating": {
+        "rate": 1.9,
+        "count": 111
+      }
+    },
+    {
+      "id": 26,
+      "title": "Product 26 - Home & Kitchen",
+      "price": 3931.99,
+      "currency": "INR",
+      "description": "High-quality Home & Kitchen item - product 26.",
+      "categoryId": 5,
+      "image": "https://picsum.photos/seed/prod26/300/300",
+      "rating": {
+        "rate": 2.8,
+        "count": 304
+      }
+    },
+    {
+      "id": 27,
+      "title": "Product 27 - Women's Clothing",
+      "price": 767.68,
+      "currency": "INR",
+      "description": "High-quality Women's Clothing item - product 27.",
+      "categoryId": 2,
+      "image": "https://picsum.photos/seed/prod27/300/300",
+      "rating": {
+        "rate": 3.0,
+        "count": 176
+      }
+    },
+    {
+      "id": 28,
+      "title": "Product 28 - Electronics",
+      "price": 33790.97,
+      "currency": "INR",
+      "description": "High-quality Electronics item - product 28.",
+      "categoryId": 3,
+      "image": "https://picsum.photos/seed/prod28/300/300",
+      "rating": {
+        "rate": 3.6,
+        "count": 313
+      }
+    },
+    {
+      "id": 29,
+      "title": "Product 29 - Sports & Outdoors",
+      "price": 1027.33,
+      "currency": "INR",
+      "description": "High-quality Sports & Outdoors item - product 29.",
+      "categoryId": 7,
+      "image": "https://picsum.photos/seed/prod29/300/300",
+      "rating": {
+        "rate": 4.3,
+        "count": 410
+      }
+    },
+    {
+      "id": 30,
+      "title": "Product 30 - Sports & Outdoors",
+      "price": 6209.85,
+      "currency": "INR",
+      "description": "High-quality Sports & Outdoors item - product 30.",
+      "categoryId": 7,
+      "image": "https://picsum.photos/seed/prod30/300/300",
+      "rating": {
+        "rate": 4.3,
+        "count": 492
+      }
+    },
+    {
+      "id": 31,
+      "title": "Product 31 - Women's Clothing",
+      "price": 3277.77,
+      "currency": "INR",
+      "description": "High-quality Women's Clothing item - product 31.",
+      "categoryId": 2,
+      "image": "https://picsum.photos/seed/prod31/300/300",
+      "rating": {
+        "rate": 2.1,
+        "count": 175
+      }
+    },
+    {
+      "id": 32,
+      "title": "Product 32 - Electronics",
+      "price": 33525.39,
+      "currency": "INR",
+      "description": "High-quality Electronics item - product 32.",
+      "categoryId": 3,
+      "image": "https://picsum.photos/seed/prod32/300/300",
+      "rating": {
+        "rate": 4.0,
+        "count": 313
+      }
+    },
+    {
+      "id": 33,
+      "title": "Product 33 - Toys & Games",
+      "price": 2844.41,
+      "currency": "INR",
+      "description": "High-quality Toys & Games item - product 33.",
+      "categoryId": 6,
+      "image": "https://picsum.photos/seed/prod33/300/300",
+      "rating": {
+        "rate": 4.4,
+        "count": 463
+      }
+    },
+    {
+      "id": 34,
+      "title": "Product 34 - Automotive",
+      "price": 18660.29,
+      "currency": "INR",
+      "description": "High-quality Automotive item - product 34.",
+      "categoryId": 10,
+      "image": "https://picsum.photos/seed/prod34/300/300",
+      "rating": {
+        "rate": 1.1,
+        "count": 467
+      }
+    },
+    {
+      "id": 35,
+      "title": "Product 35 - Automotive",
+      "price": 28453.39,
+      "currency": "INR",
+      "description": "High-quality Automotive item - product 35.",
+      "categoryId": 10,
+      "image": "https://picsum.photos/seed/prod35/300/300",
+      "rating": {
+        "rate": 4.1,
+        "count": 325
+      }
+    },
+    {
+      "id": 36,
+      "title": "Product 36 - Women's Clothing",
+      "price": 938.62,
+      "currency": "INR",
+      "description": "High-quality Women's Clothing item - product 36.",
+      "categoryId": 2,
+      "image": "https://picsum.photos/seed/prod36/300/300",
+      "rating": {
+        "rate": 2.4,
+        "count": 234
+      }
+    },
+    {
+      "id": 37,
+      "title": "Product 37 - Men's Clothing",
+      "price": 456.38,
+      "currency": "INR",
+      "description": "High-quality Men's Clothing item - product 37.",
+      "categoryId": 1,
+      "image": "https://picsum.photos/seed/prod37/300/300",
+      "rating": {
+        "rate": 2.2,
+        "count": 307
+      }
+    },
+    {
+      "id": 38,
+      "title": "Product 38 - Jewelry",
+      "price": 50019.25,
+      "currency": "INR",
+      "description": "High-quality Jewelry item - product 38.",
+      "categoryId": 9,
+      "image": "https://picsum.photos/seed/prod38/300/300",
+      "rating": {
+        "rate": 2.5,
+        "count": 129
+      }
+    },
+    {
+      "id": 39,
+      "title": "Product 39 - Electronics",
+      "price": 15277.13,
+      "currency": "INR",
+      "description": "High-quality Electronics item - product 39.",
+      "categoryId": 3,
+      "image": "https://picsum.photos/seed/prod39/300/300",
+      "rating": {
+        "rate": 3.0,
+        "count": 291
+      }
+    },
+    {
+      "id": 40,
+      "title": "Product 40 - Automotive",
+      "price": 27346.58,
+      "currency": "INR",
+      "description": "High-quality Automotive item - product 40.",
+      "categoryId": 10,
+      "image": "https://picsum.photos/seed/prod40/300/300",
+      "rating": {
+        "rate": 1.7,
+        "count": 268
+      }
+    },
+    {
+      "id": 41,
+      "title": "Product 41 - Home & Kitchen",
+      "price": 2152.24,
+      "currency": "INR",
+      "description": "High-quality Home & Kitchen item - product 41.",
+      "categoryId": 5,
+      "image": "https://picsum.photos/seed/prod41/300/300",
+      "rating": {
+        "rate": 1.9,
+        "count": 223
+      }
+    },
+    {
+      "id": 42,
+      "title": "Product 42 - Toys & Games",
+      "price": 2453.82,
+      "currency": "INR",
+      "description": "High-quality Toys & Games item - product 42.",
+      "categoryId": 6,
+      "image": "https://picsum.photos/seed/prod42/300/300",
+      "rating": {
+        "rate": 1.1,
+        "count": 377
+      }
+    },
+    {
+      "id": 43,
+      "title": "Product 43 - Beauty",
+      "price": 3105.13,
+      "currency": "INR",
+      "description": "High-quality Beauty item - product 43.",
+      "categoryId": 8,
+      "image": "https://picsum.photos/seed/prod43/300/300",
+      "rating": {
+        "rate": 1.4,
+        "count": 161
+      }
+    },
+    {
+      "id": 44,
+      "title": "Product 44 - Automotive",
+      "price": 5055.88,
+      "currency": "INR",
+      "description": "High-quality Automotive item - product 44.",
+      "categoryId": 10,
+      "image": "https://picsum.photos/seed/prod44/300/300",
+      "rating": {
+        "rate": 3.7,
+        "count": 99
+      }
+    },
+    {
+      "id": 45,
+      "title": "Product 45 - Beauty",
+      "price": 1167.12,
+      "currency": "INR",
+      "description": "High-quality Beauty item - product 45.",
+      "categoryId": 8,
+      "image": "https://picsum.photos/seed/prod45/300/300",
+      "rating": {
+        "rate": 1.3,
+        "count": 218
+      }
+    },
+    {
+      "id": 46,
+      "title": "Product 46 - Women's Clothing",
+      "price": 3632.95,
+      "currency": "INR",
+      "description": "High-quality Women's Clothing item - product 46.",
+      "categoryId": 2,
+      "image": "https://picsum.photos/seed/prod46/300/300",
+      "rating": {
+        "rate": 3.4,
+        "count": 289
+      }
+    },
+    {
+      "id": 47,
+      "title": "Product 47 - Toys & Games",
+      "price": 1410.43,
+      "currency": "INR",
+      "description": "High-quality Toys & Games item - product 47.",
+      "categoryId": 6,
+      "image": "https://picsum.photos/seed/prod47/300/300",
+      "rating": {
+        "rate": 2.1,
+        "count": 314
+      }
+    },
+    {
+      "id": 48,
+      "title": "Product 48 - Automotive",
+      "price": 15042.86,
+      "currency": "INR",
+      "description": "High-quality Automotive item - product 48.",
+      "categoryId": 10,
+      "image": "https://picsum.photos/seed/prod48/300/300",
+      "rating": {
+        "rate": 4.7,
+        "count": 360
+      }
+    },
+    {
+      "id": 49,
+      "title": "Product 49 - Automotive",
+      "price": 15775.4,
+      "currency": "INR",
+      "description": "High-quality Automotive item - product 49.",
+      "categoryId": 10,
+      "image": "https://picsum.photos/seed/prod49/300/300",
+      "rating": {
+        "rate": 4.0,
+        "count": 493
+      }
+    },
+    {
+      "id": 50,
+      "title": "Product 50 - Men's Clothing",
+      "price": 401.6,
+      "currency": "INR",
+      "description": "High-quality Men's Clothing item - product 50.",
+      "categoryId": 1,
+      "image": "https://picsum.photos/seed/prod50/300/300",
+      "rating": {
+        "rate": 4.6,
+        "count": 398
+      }
+    },
+    {
+      "id": 51,
+      "title": "Product 51 - Toys & Games",
+      "price": 1687.84,
+      "currency": "INR",
+      "description": "High-quality Toys & Games item - product 51.",
+      "categoryId": 6,
+      "image": "https://picsum.photos/seed/prod51/300/300",
+      "rating": {
+        "rate": 5.0,
+        "count": 123
+      }
+    },
+    {
+      "id": 52,
+      "title": "Product 52 - Books",
+      "price": 1466.26,
+      "currency": "INR",
+      "description": "High-quality Books item - product 52.",
+      "categoryId": 4,
+      "image": "https://picsum.photos/seed/prod52/300/300",
+      "rating": {
+        "rate": 4.4,
+        "count": 23
+      }
+    },
+    {
+      "id": 53,
+      "title": "Product 53 - Books",
+      "price": 707.6,
+      "currency": "INR",
+      "description": "High-quality Books item - product 53.",
+      "categoryId": 4,
+      "image": "https://picsum.photos/seed/prod53/300/300",
+      "rating": {
+        "rate": 3.0,
+        "count": 223
+      }
+    },
+    {
+      "id": 54,
+      "title": "Product 54 - Automotive",
+      "price": 20462.76,
+      "currency": "INR",
+      "description": "High-quality Automotive item - product 54.",
+      "categoryId": 10,
+      "image": "https://picsum.photos/seed/prod54/300/300",
+      "rating": {
+        "rate": 2.2,
+        "count": 463
+      }
+    },
+    {
+      "id": 55,
+      "title": "Product 55 - Women's Clothing",
+      "price": 1102.74,
+      "currency": "INR",
+      "description": "High-quality Women's Clothing item - product 55.",
+      "categoryId": 2,
+      "image": "https://picsum.photos/seed/prod55/300/300",
+      "rating": {
+        "rate": 4.2,
+        "count": 429
+      }
+    },
+    {
+      "id": 56,
+      "title": "Product 56 - Electronics",
+      "price": 29256.52,
+      "currency": "INR",
+      "description": "High-quality Electronics item - product 56.",
+      "categoryId": 3,
+      "image": "https://picsum.photos/seed/prod56/300/300",
+      "rating": {
+        "rate": 3.4,
+        "count": 450
+      }
+    },
+    {
+      "id": 57,
+      "title": "Product 57 - Sports & Outdoors",
+      "price": 9980.55,
+      "currency": "INR",
+      "description": "High-quality Sports & Outdoors item - product 57.",
+      "categoryId": 7,
+      "image": "https://picsum.photos/seed/prod57/300/300",
+      "rating": {
+        "rate": 1.9,
+        "count": 405
+      }
+    },
+    {
+      "id": 58,
+      "title": "Product 58 - Women's Clothing",
+      "price": 3411.04,
+      "currency": "INR",
+      "description": "High-quality Women's Clothing item - product 58.",
+      "categoryId": 2,
+      "image": "https://picsum.photos/seed/prod58/300/300",
+      "rating": {
+        "rate": 2.5,
+        "count": 149
+      }
+    },
+    {
+      "id": 59,
+      "title": "Product 59 - Books",
+      "price": 1112.83,
+      "currency": "INR",
+      "description": "High-quality Books item - product 59.",
+      "categoryId": 4,
+      "image": "https://picsum.photos/seed/prod59/300/300",
+      "rating": {
+        "rate": 4.2,
+        "count": 268
+      }
+    },
+    {
+      "id": 60,
+      "title": "Product 60 - Electronics",
+      "price": 42597.63,
+      "currency": "INR",
+      "description": "High-quality Electronics item - product 60.",
+      "categoryId": 3,
+      "image": "https://picsum.photos/seed/prod60/300/300",
+      "rating": {
+        "rate": 3.2,
+        "count": 106
+      }
+    },
+    {
+      "id": 61,
+      "title": "Product 61 - Home & Kitchen",
+      "price": 5926.3,
+      "currency": "INR",
+      "description": "High-quality Home & Kitchen item - product 61.",
+      "categoryId": 5,
+      "image": "https://picsum.photos/seed/prod61/300/300",
+      "rating": {
+        "rate": 3.0,
+        "count": 206
+      }
+    },
+    {
+      "id": 62,
+      "title": "Product 62 - Beauty",
+      "price": 911.01,
+      "currency": "INR",
+      "description": "High-quality Beauty item - product 62.",
+      "categoryId": 8,
+      "image": "https://picsum.photos/seed/prod62/300/300",
+      "rating": {
+        "rate": 3.2,
+        "count": 365
+      }
+    },
+    {
+      "id": 63,
+      "title": "Product 63 - Women's Clothing",
+      "price": 2752.13,
+      "currency": "INR",
+      "description": "High-quality Women's Clothing item - product 63.",
+      "categoryId": 2,
+      "image": "https://picsum.photos/seed/prod63/300/300",
+      "rating": {
+        "rate": 4.4,
+        "count": 192
+      }
+    },
+    {
+      "id": 64,
+      "title": "Product 64 - Sports & Outdoors",
+      "price": 4163.84,
+      "currency": "INR",
+      "description": "High-quality Sports & Outdoors item - product 64.",
+      "categoryId": 7,
+      "image": "https://picsum.photos/seed/prod64/300/300",
+      "rating": {
+        "rate": 4.4,
+        "count": 210
+      }
+    },
+    {
+      "id": 65,
+      "title": "Product 65 - Sports & Outdoors",
+      "price": 8761.47,
+      "currency": "INR",
+      "description": "High-quality Sports & Outdoors item - product 65.",
+      "categoryId": 7,
+      "image": "https://picsum.photos/seed/prod65/300/300",
+      "rating": {
+        "rate": 1.4,
+        "count": 463
+      }
+    },
+    {
+      "id": 66,
+      "title": "Product 66 - Men's Clothing",
+      "price": 551.59,
+      "currency": "INR",
+      "description": "High-quality Men's Clothing item - product 66.",
+      "categoryId": 1,
+      "image": "https://picsum.photos/seed/prod66/300/300",
+      "rating": {
+        "rate": 2.8,
+        "count": 112
+      }
+    },
+    {
+      "id": 67,
+      "title": "Product 67 - Women's Clothing",
+      "price": 1425.86,
+      "currency": "INR",
+      "description": "High-quality Women's Clothing item - product 67.",
+      "categoryId": 2,
+      "image": "https://picsum.photos/seed/prod67/300/300",
+      "rating": {
+        "rate": 2.8,
+        "count": 305
+      }
+    },
+    {
+      "id": 68,
+      "title": "Product 68 - Sports & Outdoors",
+      "price": 6486.32,
+      "currency": "INR",
+      "description": "High-quality Sports & Outdoors item - product 68.",
+      "categoryId": 7,
+      "image": "https://picsum.photos/seed/prod68/300/300",
+      "rating": {
+        "rate": 4.9,
+        "count": 181
+      }
+    },
+    {
+      "id": 69,
+      "title": "Product 69 - Women's Clothing",
+      "price": 2837.96,
+      "currency": "INR",
+      "description": "High-quality Women's Clothing item - product 69.",
+      "categoryId": 2,
+      "image": "https://picsum.photos/seed/prod69/300/300",
+      "rating": {
+        "rate": 1.3,
+        "count": 148
+      }
+    },
+    {
+      "id": 70,
+      "title": "Product 70 - Women's Clothing",
+      "price": 1234.91,
+      "currency": "INR",
+      "description": "High-quality Women's Clothing item - product 70.",
+      "categoryId": 2,
+      "image": "https://picsum.photos/seed/prod70/300/300",
+      "rating": {
+        "rate": 1.3,
+        "count": 168
+      }
+    },
+    {
+      "id": 71,
+      "title": "Product 71 - Men's Clothing",
+      "price": 1307.58,
+      "currency": "INR",
+      "description": "High-quality Men's Clothing item - product 71.",
+      "categoryId": 1,
+      "image": "https://picsum.photos/seed/prod71/300/300",
+      "rating": {
+        "rate": 4.6,
+        "count": 259
+      }
+    },
+    {
+      "id": 72,
+      "title": "Product 72 - Jewelry",
+      "price": 50138.09,
+      "currency": "INR",
+      "description": "High-quality Jewelry item - product 72.",
+      "categoryId": 9,
+      "image": "https://picsum.photos/seed/prod72/300/300",
+      "rating": {
+        "rate": 4.3,
+        "count": 199
+      }
+    },
+    {
+      "id": 73,
+      "title": "Product 73 - Electronics",
+      "price": 10429.65,
+      "currency": "INR",
+      "description": "High-quality Electronics item - product 73.",
+      "categoryId": 3,
+      "image": "https://picsum.photos/seed/prod73/300/300",
+      "rating": {
+        "rate": 3.2,
+        "count": 26
+      }
+    },
+    {
+      "id": 74,
+      "title": "Product 74 - Jewelry",
+      "price": 70406.28,
+      "currency": "INR",
+      "description": "High-quality Jewelry item - product 74.",
+      "categoryId": 9,
+      "image": "https://picsum.photos/seed/prod74/300/300",
+      "rating": {
+        "rate": 1.5,
+        "count": 139
+      }
+    },
+    {
+      "id": 75,
+      "title": "Product 75 - Books",
+      "price": 1396.18,
+      "currency": "INR",
+      "description": "High-quality Books item - product 75.",
+      "categoryId": 4,
+      "image": "https://picsum.photos/seed/prod75/300/300",
+      "rating": {
+        "rate": 4.2,
+        "count": 48
+      }
+    },
+    {
+      "id": 76,
+      "title": "Product 76 - Men's Clothing",
+      "price": 1325.49,
+      "currency": "INR",
+      "description": "High-quality Men's Clothing item - product 76.",
+      "categoryId": 1,
+      "image": "https://picsum.photos/seed/prod76/300/300",
+      "rating": {
+        "rate": 3.6,
+        "count": 308
+      }
+    },
+    {
+      "id": 77,
+      "title": "Product 77 - Sports & Outdoors",
+      "price": 9546.65,
+      "currency": "INR",
+      "description": "High-quality Sports & Outdoors item - product 77.",
+      "categoryId": 7,
+      "image": "https://picsum.photos/seed/prod77/300/300",
+      "rating": {
+        "rate": 3.5,
+        "count": 226
+      }
+    },
+    {
+      "id": 78,
+      "title": "Product 78 - Beauty",
+      "price": 1771.24,
+      "currency": "INR",
+      "description": "High-quality Beauty item - product 78.",
+      "categoryId": 8,
+      "image": "https://picsum.photos/seed/prod78/300/300",
+      "rating": {
+        "rate": 5.0,
+        "count": 255
+      }
+    },
+    {
+      "id": 79,
+      "title": "Product 79 - Home & Kitchen",
+      "price": 6676.37,
+      "currency": "INR",
+      "description": "High-quality Home & Kitchen item - product 79.",
+      "categoryId": 5,
+      "image": "https://picsum.photos/seed/prod79/300/300",
+      "rating": {
+        "rate": 3.5,
+        "count": 480
+      }
+    },
+    {
+      "id": 80,
+      "title": "Product 80 - Home & Kitchen",
+      "price": 6615.74,
+      "currency": "INR",
+      "description": "High-quality Home & Kitchen item - product 80.",
+      "categoryId": 5,
+      "image": "https://picsum.photos/seed/prod80/300/300",
+      "rating": {
+        "rate": 4.7,
+        "count": 161
+      }
+    },
+    {
+      "id": 81,
+      "title": "Product 81 - Electronics",
+      "price": 31112.35,
+      "currency": "INR",
+      "description": "High-quality Electronics item - product 81.",
+      "categoryId": 3,
+      "image": "https://picsum.photos/seed/prod81/300/300",
+      "rating": {
+        "rate": 2.8,
+        "count": 193
+      }
+    },
+    {
+      "id": 82,
+      "title": "Product 82 - Books",
+      "price": 746.91,
+      "currency": "INR",
+      "description": "High-quality Books item - product 82.",
+      "categoryId": 4,
+      "image": "https://picsum.photos/seed/prod82/300/300",
+      "rating": {
+        "rate": 1.5,
+        "count": 254
+      }
+    },
+    {
+      "id": 83,
+      "title": "Product 83 - Automotive",
+      "price": 7880.52,
+      "currency": "INR",
+      "description": "High-quality Automotive item - product 83.",
+      "categoryId": 10,
+      "image": "https://picsum.photos/seed/prod83/300/300",
+      "rating": {
+        "rate": 3.1,
+        "count": 347
+      }
+    },
+    {
+      "id": 84,
+      "title": "Product 84 - Electronics",
+      "price": 3248.95,
+      "currency": "INR",
+      "description": "High-quality Electronics item - product 84.",
+      "categoryId": 3,
+      "image": "https://picsum.photos/seed/prod84/300/300",
+      "rating": {
+        "rate": 1.6,
+        "count": 447
+      }
+    },
+    {
+      "id": 85,
+      "title": "Product 85 - Beauty",
+      "price": 3568.32,
+      "currency": "INR",
+      "description": "High-quality Beauty item - product 85.",
+      "categoryId": 8,
+      "image": "https://picsum.photos/seed/prod85/300/300",
+      "rating": {
+        "rate": 1.2,
+        "count": 264
+      }
+    },
+    {
+      "id": 86,
+      "title": "Product 86 - Automotive",
+      "price": 15710.77,
+      "currency": "INR",
+      "description": "High-quality Automotive item - product 86.",
+      "categoryId": 10,
+      "image": "https://picsum.photos/seed/prod86/300/300",
+      "rating": {
+        "rate": 4.0,
+        "count": 266
+      }
+    },
+    {
+      "id": 87,
+      "title": "Product 87 - Women's Clothing",
+      "price": 3774.75,
+      "currency": "INR",
+      "description": "High-quality Women's Clothing item - product 87.",
+      "categoryId": 2,
+      "image": "https://picsum.photos/seed/prod87/300/300",
+      "rating": {
+        "rate": 2.5,
+        "count": 182
+      }
+    },
+    {
+      "id": 88,
+      "title": "Product 88 - Automotive",
+      "price": 11704.87,
+      "currency": "INR",
+      "description": "High-quality Automotive item - product 88.",
+      "categoryId": 10,
+      "image": "https://picsum.photos/seed/prod88/300/300",
+      "rating": {
+        "rate": 1.3,
+        "count": 36
+      }
+    },
+    {
+      "id": 89,
+      "title": "Product 89 - Home & Kitchen",
+      "price": 1624.08,
+      "currency": "INR",
+      "description": "High-quality Home & Kitchen item - product 89.",
+      "categoryId": 5,
+      "image": "https://picsum.photos/seed/prod89/300/300",
+      "rating": {
+        "rate": 4.3,
+        "count": 282
+      }
+    },
+    {
+      "id": 90,
+      "title": "Product 90 - Jewelry",
+      "price": 17054.37,
+      "currency": "INR",
+      "description": "High-quality Jewelry item - product 90.",
+      "categoryId": 9,
+      "image": "https://picsum.photos/seed/prod90/300/300",
+      "rating": {
+        "rate": 1.6,
+        "count": 457
+      }
+    },
+    {
+      "id": 91,
+      "title": "Product 91 - Men's Clothing",
+      "price": 1282.41,
+      "currency": "INR",
+      "description": "High-quality Men's Clothing item - product 91.",
+      "categoryId": 1,
+      "image": "https://picsum.photos/seed/prod91/300/300",
+      "rating": {
+        "rate": 4.4,
+        "count": 429
+      }
+    },
+    {
+      "id": 92,
+      "title": "Product 92 - Electronics",
+      "price": 28915.77,
+      "currency": "INR",
+      "description": "High-quality Electronics item - product 92.",
+      "categoryId": 3,
+      "image": "https://picsum.photos/seed/prod92/300/300",
+      "rating": {
+        "rate": 3.0,
+        "count": 257
+      }
+    },
+    {
+      "id": 93,
+      "title": "Product 93 - Home & Kitchen",
+      "price": 5858.99,
+      "currency": "INR",
+      "description": "High-quality Home & Kitchen item - product 93.",
+      "categoryId": 5,
+      "image": "https://picsum.photos/seed/prod93/300/300",
+      "rating": {
+        "rate": 3.4,
+        "count": 470
+      }
+    },
+    {
+      "id": 94,
+      "title": "Product 94 - Home & Kitchen",
+      "price": 6909.56,
+      "currency": "INR",
+      "description": "High-quality Home & Kitchen item - product 94.",
+      "categoryId": 5,
+      "image": "https://picsum.photos/seed/prod94/300/300",
+      "rating": {
+        "rate": 3.6,
+        "count": 279
+      }
+    },
+    {
+      "id": 95,
+      "title": "Product 95 - Electronics",
+      "price": 21168.85,
+      "currency": "INR",
+      "description": "High-quality Electronics item - product 95.",
+      "categoryId": 3,
+      "image": "https://picsum.photos/seed/prod95/300/300",
+      "rating": {
+        "rate": 4.1,
+        "count": 115
+      }
+    },
+    {
+      "id": 96,
+      "title": "Product 96 - Beauty",
+      "price": 1097.8,
+      "currency": "INR",
+      "description": "High-quality Beauty item - product 96.",
+      "categoryId": 8,
+      "image": "https://picsum.photos/seed/prod96/300/300",
+      "rating": {
+        "rate": 1.8,
+        "count": 146
+      }
+    },
+    {
+      "id": 97,
+      "title": "Product 97 - Books",
+      "price": 1048.28,
+      "currency": "INR",
+      "description": "High-quality Books item - product 97.",
+      "categoryId": 4,
+      "image": "https://picsum.photos/seed/prod97/300/300",
+      "rating": {
+        "rate": 4.2,
+        "count": 160
+      }
+    },
+    {
+      "id": 98,
+      "title": "Product 98 - Sports & Outdoors",
+      "price": 5438.87,
+      "currency": "INR",
+      "description": "High-quality Sports & Outdoors item - product 98.",
+      "categoryId": 7,
+      "image": "https://picsum.photos/seed/prod98/300/300",
+      "rating": {
+        "rate": 4.4,
+        "count": 184
+      }
+    },
+    {
+      "id": 99,
+      "title": "Product 99 - Books",
+      "price": 1477.73,
+      "currency": "INR",
+      "description": "High-quality Books item - product 99.",
+      "categoryId": 4,
+      "image": "https://picsum.photos/seed/prod99/300/300",
+      "rating": {
+        "rate": 3.6,
+        "count": 347
+      }
+    },
+    {
+      "id": 100,
+      "title": "Product 100 - Jewelry",
+      "price": 52423.28,
+      "currency": "INR",
+      "description": "High-quality Jewelry item - product 100.",
+      "categoryId": 9,
+      "image": "https://picsum.photos/seed/prod100/300/300",
+      "rating": {
+        "rate": 2.5,
+        "count": 219
+      }
+    }
+  ]
+}

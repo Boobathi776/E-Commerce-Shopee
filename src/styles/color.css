@@ -1,0 +1,17 @@
+:root{
+    --primary-color : #3b3ef6;
+    --nav-active-color : rgb(12, 11, 11);
+
+    --nav-inactive-color : white;
+    --nav-active-bgcolor : white;
+
+    /* Button colors */
+    --add-to-cart-btn-bgcolor : rgb(255, 179, 0);
+    --add-to-cart-btn-color : rgb(254, 247, 247);
+    --buy-now-btn-bgcolor : red;
+    --buy-now-btn-color : white;
+
+    --proceed-buy-btn-bgcolor : rgb(255, 179, 0) ;
+    --proceed-buy-btn-color :  rgb(254, 247, 247);
+
+}
